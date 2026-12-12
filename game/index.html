@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07182a">
+<title>Lantern of the Sunken Vault — a maze adventure</title>
+<meta name="description" content="Descend three flooded depths with one lantern: chart the maze as you go, find each brass key, dodge the sentinels, and reach the glowing portal. Timed, step-counted, fully offline.">
+<link rel="stylesheet" href="./css/vault.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Lantern of the Sunken Vault. Move with WASD or arrow keys, dash with Shift, click to walk somewhere, right-click to throw a flare. Find the brass key in each depth, then reach the glowing portal before the sentinels catch you."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<noscript><p style="color:#eaf7ff;text-align:center">Lantern of the Sunken Vault needs JavaScript to light the lantern.</p></noscript>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
